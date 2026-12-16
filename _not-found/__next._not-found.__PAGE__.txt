@@ -1,0 +1,55 @@
+1:"$Sreact.fragment"
+2:"/Portfolio/_next/static/chunks/3dux0v7upcp5h.js"
+3:"/Portfolio/_next/static/chunks/0scuvb5cevmgh.js"
+4:I[70591,["$2","$3"],"Providers"]
+5:I[47572,["$2","$3"],"ShaderFlow"]
+6:I[6809,["$2","$3"],"Nav"]
+7:I[39756,["$2","$3"],"default"]
+8:I[37457,["$2","$3"],"default"]
+f:I[97367,["$2","$3"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2","$3"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2","$3"],"$15"]
+:HL["/Portfolio/_next/static/chunks/2k6o2o2g_n226.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main-content","className":"flex h-screen flex-col items-center justify-center text-center","children":["$","div",null,{"children":[["$","h1",null,{"className":"border-foreground/30 mr-5 inline-block border-r pr-[23px] align-top text-2xl leading-[49px] font-medium","children":"404"}],["$","div",null,{"className":"inline-block","children":["$","h2",null,{"className":"text-sm leading-[49px] font-normal","children":"This page could not be found."}]}]]}]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
+b:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Portfolio/_next/static/chunks/2k6o2o2g_n226.css","precedence":"next"}],["$","script","script-0",{"src":"/Portfolio/_next/static/chunks/3dux0v7upcp5h.js","async":true}],["$","script","script-1",{"src":"/Portfolio/_next/static/chunks/0scuvb5cevmgh.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"bg-background text-foreground min-h-screen font-sans antialiased","children":["$","$L4",null,{"children":[["$","div",null,{"className":"pointer-events-none absolute inset-x-0 top-0 z-[9999] block h-2.5 bg-[var(--frame)] max-[850px]:hidden","aria-hidden":"true"}],["$","div",null,{"className":"pointer-events-none absolute inset-y-0 left-0 z-[9999] block w-2.5 bg-[var(--frame)] max-[850px]:hidden","aria-hidden":"true"}],["$","div",null,{"className":"pointer-events-none absolute inset-y-0 right-0 z-[9999] block w-2.5 bg-[var(--frame)] max-[850px]:hidden","aria-hidden":"true"}],["$","svg",null,{"className":"pointer-events-none absolute top-2.5 left-2.5 z-[9998] block rotate-90 text-[var(--frame)] max-[850px]:hidden","width":"50","height":"50","viewBox":"0 0 50 50","fill":"none","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","children":["$","path",null,{"d":"M5.50871e-06 0C-0.00788227 37.3001 8.99616 50.0116 50 50H5.50871e-06V0Z","fill":"currentColor"}]}],["$","svg",null,{"className":"pointer-events-none absolute top-2.5 right-2.5 z-[9998] block rotate-180 text-[var(--frame)] max-[850px]:hidden","width":"50","height":"50","viewBox":"0 0 50 50","fill":"none","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","children":["$","path",null,{"d":"M5.50871e-06 0C-0.00788227 37.3001 8.99616 50.0116 50 50H5.50871e-06V0Z","fill":"currentColor"}]}],["$","a",null,{"href":"#main-content","className":"border-ring bg-background text-foreground focus:outline-ring absolute top-4 -left-[9999px] z-[9999] rounded-md border-2 px-4 py-3 font-semibold no-underline focus:left-4 focus:outline-2 focus:outline-offset-2 focus:outline-solid","children":"Skip to main content"}],["$","div",null,{"aria-hidden":"true","className":"pointer-events-none absolute inset-x-0 top-0 -z-10 h-225 overflow-hidden","children":["$","div",null,{"className":"absolute inset-0 opacity-50 md:opacity-100","children":["$","$L5",null,{"brightness":3,"iterations":10,"flowSpeed":[0,0.1]}]}]}],["$","$L6",null,{}],["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","main",null,{"id":"main-content","className":"flex h-screen flex-col items-center justify-center text-center","children":["$","div",null,{"children":[["$","h1",null,{"className":"border-foreground/30 mr-5 inline-block border-r pr-[23px] align-top text-2xl leading-[49px] font-medium","children":"404"}],["$","div",null,{"className":"inline-block","children":["$","h2",null,{"className":"text-sm leading-[49px] font-normal","children":"This page could not be found."}]}]]}]}],[]]}]]}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0a0a0a","media":"(prefers-color-scheme: dark)"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"404: This page could not be found."}],["$","meta","1",{"name":"description","content":"Jay Bombatkar is an embedded systems engineer and PCB designer building reliable hardware, STM32 firmware, and production-ready boards in KiCad and Altium."}],["$","link","2",{"rel":"author","href":"https://jayxgithub.github.io/Portfolio"}],["$","meta","3",{"name":"author","content":"Jay Bombatkar"}],["$","link","4",{"rel":"manifest","href":"/Portfolio/site.webmanifest"}],["$","meta","5",{"name":"keywords","content":"embedded systems,PCB design,STM32,KiCad,Altium Designer,hardware engineer"}],"$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],"$L2e"]}],"p":"$@2f","v":null,"s":"$a"}},"a":"$@30","u":"$@31","b":"Noi0sPO-aNMFqHbhmiEaY"}
+32:I[27201,["$2","$3"],"IconMark"]
+11:null
+17:["$","meta","6",{"name":"creator","content":"Jay Bombatkar"}]
+18:["$","meta","7",{"name":"publisher","content":"Jay Bombatkar"}]
+19:["$","meta","8",{"name":"robots","content":"index, follow"}]
+1a:["$","meta","9",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
+1b:["$","link","10",{"rel":"canonical","href":"https://jayxgithub.github.io/Portfolio/"}]
+1c:["$","meta","11",{"property":"og:title","content":"Jay Bombatkar"}]
+1d:["$","meta","12",{"property":"og:description","content":"Jay Bombatkar is an embedded systems engineer and PCB designer building reliable hardware, STM32 firmware, and production-ready boards in KiCad and Altium."}]
+1e:["$","meta","13",{"property":"og:url","content":"https://jayxgithub.github.io/Portfolio/"}]
+1f:["$","meta","14",{"property":"og:site_name","content":"Jay Bombatkar"}]
+20:["$","meta","15",{"property":"og:locale","content":"en_US"}]
+21:["$","meta","16",{"property":"og:image","content":"https://jayxgithub.github.io/Portfolio/og-image.jpg"}]
+22:["$","meta","17",{"property":"og:image:width","content":"1200"}]
+23:["$","meta","18",{"property":"og:image:height","content":"630"}]
+24:["$","meta","19",{"property":"og:image:alt","content":"Jay Bombatkar"}]
+25:["$","meta","20",{"property":"og:type","content":"website"}]
+26:["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}]
+27:["$","meta","22",{"name":"twitter:creator","content":"Jay Bombatkar"}]
+28:["$","meta","23",{"name":"twitter:title","content":"Jay Bombatkar"}]
+29:["$","meta","24",{"name":"twitter:description","content":"Jay Bombatkar is an embedded systems engineer and PCB designer building reliable hardware, STM32 firmware, and production-ready boards in KiCad and Altium."}]
+2a:["$","meta","25",{"name":"twitter:image","content":"https://jayxgithub.github.io/Portfolio/og-image.jpg"}]
+2b:["$","link","26",{"rel":"icon","href":"/Portfolio/favicon.ico?favicon.1tintsczcbhwo.ico","sizes":"48x48","type":"image/x-icon"}]
+2c:["$","link","27",{"rel":"apple-touch-icon","href":"/Portfolio/apple-icon.png?apple-icon.0su3jmcw2guwx.png","sizes":"180x180","type":"image/png"}]
+2d:["$","$L32","28",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+a:300
+31:true
+a:C
+30:0
+c:"$undefined"
+9:"$undefined"
+2f:"$undefined"
+12:"$undefined"
