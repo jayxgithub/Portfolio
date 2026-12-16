@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://jayxgithub.github.io/Portfolio
+Sitemap: https://jayxgithub.github.io/Portfolio/sitemap.xml
