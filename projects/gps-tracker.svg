@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -140 880 660" role="img" aria-label="GPS GSM asset tracker block diagram">
+<rect x="0" y="-140" width="880" height="660" fill="#0b1220"/>
+<g stroke="#38bdf8" stroke-width="1.5" fill="none" opacity=".7">
+<path d="M140 110V150M140 220V260M240 295H290V195H340M240 185H290"/><path d="M540 195H590V75H640M540 195H590V185H640M540 215H600V295H640M440 240V280M440 110V150"/></g>
+<g font-family="ui-sans-serif,system-ui,sans-serif" text-anchor="middle">
+<rect x="40" y="40" width="200" height="70" rx="12" fill="#111c33" stroke="#38bdf8" stroke-opacity=".55"/><text x="140.0" y="73.0" fill="#e2e8f0" font-size="16" font-weight="600">Li-Ion cell</text><text x="140.0" y="95.0" fill="#94a3b8" font-size="12.5">3.7 V</text>
+<rect x="40" y="150" width="200" height="70" rx="12" fill="#111c33" stroke="#38bdf8" stroke-opacity=".55"/><text x="140.0" y="183.0" fill="#e2e8f0" font-size="16" font-weight="600">TP4056 charger</text><text x="140.0" y="205.0" fill="#94a3b8" font-size="12.5">NTC protection</text>
+<rect x="40" y="260" width="200" height="70" rx="12" fill="#111c33" stroke="#38bdf8" stroke-opacity=".55"/><text x="140.0" y="293.0" fill="#e2e8f0" font-size="16" font-weight="600">MT3608 boost</text><text x="140.0" y="315.0" fill="#94a3b8" font-size="12.5">3.7 V → 4.1 V</text>
+<rect x="340" y="40" width="200" height="70" rx="12" fill="#111c33" stroke="#38bdf8" stroke-opacity=".55"/><text x="440.0" y="73.0" fill="#e2e8f0" font-size="16" font-weight="600">AMS1117</text><text x="440.0" y="95.0" fill="#94a3b8" font-size="12.5">3.3 V regulator</text>
+<rect x="340" y="150" width="200" height="90" rx="12" fill="#111c33" stroke="#38bdf8" stroke-opacity=".55"/><text x="440.0" y="193.0" fill="#e2e8f0" font-size="16" font-weight="600">ESP32-S3-WROOM-1</text><text x="440.0" y="215.0" fill="#94a3b8" font-size="12.5">host MCU</text>
+<rect x="340" y="280" width="200" height="70" rx="12" fill="#111c33" stroke="#38bdf8" stroke-opacity=".55"/><text x="440.0" y="313.0" fill="#e2e8f0" font-size="16" font-weight="600">CAT24C256</text><text x="440.0" y="335.0" fill="#94a3b8" font-size="12.5">EEPROM data log</text>
+<rect x="640" y="40" width="200" height="70" rx="12" fill="#111c33" stroke="#38bdf8" stroke-opacity=".55"/><text x="740.0" y="73.0" fill="#e2e8f0" font-size="16" font-weight="600">NEO-M8Q</text><text x="740.0" y="95.0" fill="#94a3b8" font-size="12.5">GNSS + active patch</text>
+<rect x="640" y="150" width="200" height="70" rx="12" fill="#111c33" stroke="#38bdf8" stroke-opacity=".55"/><text x="740.0" y="183.0" fill="#e2e8f0" font-size="16" font-weight="600">SIM800C</text><text x="740.0" y="205.0" fill="#94a3b8" font-size="12.5">GSM / GPRS</text>
+<rect x="640" y="260" width="200" height="70" rx="12" fill="#111c33" stroke="#38bdf8" stroke-opacity=".55"/><text x="740.0" y="293.0" fill="#e2e8f0" font-size="16" font-weight="600">TXS0108E</text><text x="740.0" y="315.0" fill="#94a3b8" font-size="12.5">level shifting</text>
+<text x="440" y="368" fill="#64748b" font-size="12">GPS + GSM asset tracker · KiCad · block diagram</text></g></svg>
